@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/EraPage.tsx","./src/components/FinalePage.tsx","./src/components/IntroPage.tsx","./src/components/PaperTexture.tsx","./src/components/ScrollChrome.tsx","./src/components/ScrollOfHistory.tsx","./src/components/ScrollRod.tsx","./src/data/eras.ts"],"version":"5.8.3"}
